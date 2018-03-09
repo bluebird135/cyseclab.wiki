@@ -2,11 +2,11 @@
 * Ajax für die Anzeige der check Ergebnisse (Alex K)
 * Beschreibungen für die Attacken schreiben
 * Urlcheck
-  * ROBOT
-  * Heartbleed
+  * ROBOT ✓
+  * Heartbleed ✓
   * BEAST
   * BREACH
   * POODLE
-  * DROWN
+  * DROWN ✓
   * Detecting deprecated/weak ciphers
   * Lucky13 (optional)
