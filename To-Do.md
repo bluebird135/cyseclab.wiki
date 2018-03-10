@@ -1,5 +1,5 @@
 * Webseite weiter designen
-* Ajax für die Anzeige der check Ergebnisse (Alex K)
+* Ajax für die Anzeige der check Ergebnisse (?)
 * Beschreibungen für die Attacken schreiben
 * Urlcheck
   * ROBOT ✓
