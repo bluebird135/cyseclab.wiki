@@ -6,7 +6,7 @@
   * ROBOT ✓
   * Heartbleed ✓
   * BEAST ✓
-  * BREACH
+  * BREACH (Ist keine SSL-Vuln. Die SSL-Variante ist CRIME. CRIME ist implementiert)
   * POODLE ✓
   * DROWN ✓
   * Detecting deprecated/weak ciphers ✓
