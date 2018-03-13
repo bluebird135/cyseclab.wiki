@@ -7,7 +7,7 @@
   * Heartbleed ✓
   * BEAST
   * BREACH
-  * POODLE
+  * POODLE ✓
   * DROWN ✓
-  * Detecting deprecated/weak ciphers
+  * Detecting deprecated/weak ciphers ✓
   * Lucky13 (optional)
