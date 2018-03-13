@@ -5,7 +5,7 @@
 * Urlcheck
   * ROBOT ✓
   * Heartbleed ✓
-  * BEAST
+  * BEAST ✓
   * BREACH
   * POODLE ✓
   * DROWN ✓
