@@ -1,6 +1,6 @@
 * Webseite weiter designen
 * Ergebnis Anzeige auf Webseite sortieren - Weak Ciphers ganz unten aufführen
-* Ajax für die Anzeige der check Ergebnisse (?)
+* Ajax für die Anzeige der check Ergebnisse (?) - Unnötig 
 * Beschreibungen für die Attacken schreiben
 * Urlcheck
   * ROBOT ✓
