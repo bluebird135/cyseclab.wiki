@@ -11,3 +11,4 @@
   * DROWN ✓
   * Detecting deprecated/weak ciphers ✓
   * Lucky13 (optional)
+  * WSGI Anbindung Apache und DJANGO auf SIT Umgebung
