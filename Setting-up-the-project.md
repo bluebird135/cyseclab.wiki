@@ -5,7 +5,7 @@ This page details the steps required to run the project using Django.
 The project requires the following:\
 **Python** >3.0.0\
 **pip** for python3\
-**Django** > v2.0.0\
+**Django** >v2.0.0\
 **virtualenv** (optional)
 
 ## Setup
