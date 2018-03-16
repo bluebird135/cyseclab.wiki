@@ -9,7 +9,7 @@ In 1998, Daniel Bleichenbacher discovered that the error messages given by SSL s
 ## Heartbleed
 Heartbleed is a security bug in the OpenSSL cryptography library. Since it is commonly used for the implementation in Transport Layer Security (TLS), the bug can affect many webservers. It was introduced in the software in 2012 and publicly disclosed and patched in April of 2014 and consists of an buffer over-read in the implementation of the TLS heartbeat extension due to improper input validation. For more information visit http://heartbleed.com/.
 
-### BEAST
+## BEAST
 The BEAST (Browser Exploit Against SSL/TLS) vulnerability exploits a flaw in TLS 1.0. It uses a weakness in cipher block chaining (CBC) that enables a man-in-the-middle attack to obtain and decrypt authentication tokens.
 
 ## CRIME
