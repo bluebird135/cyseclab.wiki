@@ -18,19 +18,18 @@ If you are new to Django, the following articles may prove helpful in understand
 
 ## Setup
 ### Setting up virtualenv
-#### 1. Set up virtual environment in the _cyseclab_ folder
+#### Set up virtual environment in the _cyseclab_ folder
 ```
 cd cyseclab
 virtualenv -p python3 venv
 ```
 
-#### 2. Activate the virtual environment
+#### Activate the virtual environment
 ```
 source venv/bin/activate
 ```
 
-
-#### 3. Install requirements in the virtual environment
+#### Install requirements in the virtual environment
 ```
 pip install -Ur requirements.txt
 ```
