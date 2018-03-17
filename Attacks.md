@@ -1,5 +1,5 @@
 # Attacks
-The attacks that are checked against are described in this section.
+The attacks that are checked against are described in this section. The vulerabilities to certain attacks are detected by examining the information of a SSL/TLS handshake or probing the server with specifically designed payloads.
 
 ## ROBOT
 The Return Of Bleichenbacher's Oracle Threat, or ROBOT for short, is a vulnerability that allows performing RSA decryption and signing operations with the private key of a TLS server. 
