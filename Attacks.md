@@ -21,5 +21,8 @@ The POODLE attack (which stands for Padding Oracle On Downgraded Legacy Encrypti
 ## DROWN
 The DROWN (Decrypting RSA with Obsolete and Weakened eNcryption) attack is a cross-protocol bug that attacks servers supporting modern TLS procotols by using their support for deprecated and insecure protocols like SSLv2. If the protocols share the same public key credentials, as is the normal case, an attacker can attack the SSLv2 connection and decrypt captured handshakes of TLS connections. For more information visit https://drownattack.com/.
 
+## LUCKY13
+The Lucky Thirteen attack exploits a vulnerability in the TLS versions 1.1 and 1.2. It's a timing attack that is applicable due to a flaw in the TLS specification. The vulnerability allows a Man-in-the-Middle attacker to recover plaintext from a TLS connection that uses CBC-mode encryption.
+
 ## Detecting deprecated or weak ciphers
 In order to secure data that is being transferred, TLS/SSL makes use of one or more cipher suites. A cipher suite is a combination of authentication, encryption and message authentication code (MAC) algorithms, all of which are used during the negotiation of security settings for a TLS/SSL connection and the secure transfer of data. For more information visit https://www.acunetix.com/blog/articles/tls-ssl-cipher-hardening/.
