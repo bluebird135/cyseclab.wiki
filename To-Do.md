@@ -14,3 +14,4 @@
 * WSGI Anbindung Apache und Django auf SIT Umgebung ✓
 * Server VM HTTPS einrichten (optional)
 * Django Deployment Checkliste abarbeiten: [Checklist](https://docs.djangoproject.com/en/2.0/howto/deployment/checklist/) 
+* Mobile Ansicht der Webseite verbessern (optional)
