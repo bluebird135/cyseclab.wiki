@@ -11,4 +11,5 @@
   * DROWN ✓
   * Detecting deprecated/weak ciphers ✓
   * Lucky13 (optional)
-* WSGI Anbindung Apache und Django auf SIT Umgebung
+* WSGI Anbindung Apache und Django auf SIT Umgebung ✓
+* Server VM HTTPS einrichten (optional)
