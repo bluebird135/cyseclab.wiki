@@ -40,3 +40,12 @@ Django can be started with the following commands. If you use virtualenv, be sur
 cd cyseclab
 python manage.py runserver
 ```
+
+### Additional server setup
+The server additionally requires Apache and Gunicorn for it's webservice. Gunicorn can be installed in the virtual environment using
+```
+source venv/bin/activate
+pip install gunicorn
+```
+
+The configuration for Apache and the systemd service file for Gunicorn are located in the _configs_ folder.
