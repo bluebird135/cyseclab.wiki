@@ -49,3 +49,11 @@ pip install gunicorn
 ```
 
 The configuration for Apache and the systemd service file for Gunicorn are located in the _configs_ folder.
+
+### Setting up Gunicorn
+When deploying the project for production, it is advisable to switch out Django for other, production-ready webservers, such as Gunicorn. This service can be started as a systemd service. An example service configuration can be found in `config/gunicorn.service`. 
+```
+sudo cp config/gunicorn.service /etc/systemd/system/gunicorn.service
+sudo systemctl start gunicorn.service
+sudo systemctl enable gunicorn.service
+```
